@@ -1,0 +1,6 @@
+{
+  "name": "Social Voice Chat",
+  "description": "A production-ready social voice chat application similar to InFriend and Yalla, featuring Firebase Authentication, Firestore databases, and interactive voice room simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
